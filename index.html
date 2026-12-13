@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oni Ebenezer Tomiwa | Full-Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Oni Ebenezer Tomiwa (EZITOM), a full-stack web developer building websites and web apps for businesses in Nigeria.">
+  <script>
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved === "dark" || saved === "light") document.documentElement.setAttribute("data-theme", saved);
+      else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.setAttribute("data-theme", "dark");
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar navbar-expand-md site-nav" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand brand" href="#home">EZITOM</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-md-center gap-md-2">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item">
+            <button id="themeToggle" class="btn btn-theme" type="button" aria-label="Switch to dark mode" aria-pressed="false">Dark mode</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <p class="hero-kicker">Full-stack web developer, Nigeria</p>
+            <h1 class="hero-title">Oni Ebenezer Tomiwa</h1>
+            <p class="hero-lead">I build fast, clear websites and web apps for businesses, from the first sketch to a live deployment. Most of my work is HTML, CSS and JavaScript on the front, Node.js and Supabase behind it.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#projects" class="btn btn-accent">See my projects</a>
+              <a href="#contact" class="btn btn-outline-line">Send a message</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="stack-block" aria-label="Tools I use">
+              <h2 class="stack-title">What I work with</h2>
+              <ul class="stack-list">
+                <li><span>Front end</span>HTML, CSS, JavaScript, React, Next.js, Bootstrap</li>
+                <li><span>Back end</span>Node.js, Express, Python (Flask)</li>
+                <li><span>Data and content</span>Supabase, Sanity.io</li>
+                <li><span>Tooling</span>Vite, WordPress, Groq LLM APIs</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4"><h2 class="section-title">About</h2></div>
+          <div class="col-lg-8 about-text">
+            <p>I started freelancing as EZITOM in October 2022 and have since worked on several client projects at the same time: shops, booking sites, a hospital system, a school platform and a data top-up service.</p>
+            <p>I graduated in 2026 with a B.Sc. in Computer Science from Bamidele Olumilua University of Education, Science and Technology Ikere-Ekiti. I recently added React, Next.js and Sanity.io to the tools I use on projects.</p>
+            <p>I care about pages that load quickly, read well on a phone and do exactly what they say they do.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="row g-5 mb-4">
+          <div class="col-lg-4"><h2 class="section-title">Projects</h2></div>
+          <div class="col-lg-8"><p class="section-intro">A selection of client and demo work. More code is on my GitHub profile.</p></div>
+        </div>
+        <div class="row g-4" id="projectGrid">
+          <div class="col-md-6 col-xl-4">
+            <article class="project">
+              <h3>Dupsy's Timeless Treasure</h3>
+              <p>Jewelry website with a booking and delivery flow. Customers order without creating an account.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="project">
+              <h3>VICKYDATA</h3>
+              <p>Platform for buying airtime and mobile data, built for a Nigerian client.</p>
+              <ul class="tags"><li>Node.js</li><li>Express</li><li>Supabase</li></ul>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="project">
+              <h3>Just Path Hospital</h3>
+              <p>Hospital management system with separate dashboards for each staff role.</p>
+              <ul class="tags"><li>Role-based access</li><li>Node.js</li><li>Supabase</li></ul>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="project">
+              <h3>School LMS</h3>
+              <p>Multi-tenant learning platform where each secondary school gets its own space.</p>
+              <ul class="tags"><li>Multi-tenant</li><li>Node.js</li><li>Supabase</li></ul>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="project">
+              <h3>Gadget Store</h3>
+              <p>Online store with a cart and reviews that unlock after delivery.</p>
+              <ul class="tags"><li>E-commerce</li><li>JavaScript</li><li>Supabase</li></ul>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-4">
+            <article class="project">
+              <h3>LeSeft Nigeria demo</h3>
+              <p>Company site with content managed in a CMS, deployed on Vercel.</p>
+              <ul class="tags"><li>Next.js</li><li>Sanity.io</li><li>Vercel</li></ul>
+            </article>
+          </div>
+        </div>
+        <p class="mt-4 mb-0"><a class="text-link" href="https://github.com/Ezitom" target="_blank" rel="noopener">Browse more on GitHub</a></p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-intro">Tell me what you need built. I reply to every message.</p>
+          </div>
+          <div class="col-lg-8">
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" name="name" autocomplete="name" required minlength="2" maxlength="80">
+                  <div class="invalid-feedback" id="nameError"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                  <div class="invalid-feedback" id="emailError"></div>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" class="form-control" id="subject" name="subject" required minlength="3" maxlength="120">
+                  <div class="invalid-feedback" id="subjectError"></div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" name="message" rows="6" required minlength="20" maxlength="1000"></textarea>
+                  <div class="d-flex justify-content-between">
+                    <div class="invalid-feedback d-block-when-invalid" id="messageError"></div>
+                    <small class="count" id="messageCount">0 / 1000</small>
+                  </div>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                  <button type="submit" class="btn btn-accent">Send message</button>
+                  <p id="formStatus" class="form-status mb-0" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span>&copy; <span id="year"></span> EZITOM</span>
+      <a class="text-link" href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
