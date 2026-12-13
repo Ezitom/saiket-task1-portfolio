@@ -22,7 +22,7 @@ Built for the Saiket Systems Full Stack Development Internship, Task 1.
 - HTML5
 - CSS3 (custom properties for theming and responsive styling)
 - Vanilla JavaScript (theme switching and form validation)
-- Bootstrap 5.3.3 (via CDN)
+- CSS Framework: Bootstrap 5.3.3 (via CDN)
 - Google Fonts (Bricolage Grotesque and IBM Plex Sans)
 
 ## How to Run Locally
